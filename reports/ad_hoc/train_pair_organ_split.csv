@@ -1,0 +1,55 @@
+organ_id,test,train,val,TOTAL
+Adipose - Subcutaneous,1958,15311,1866,19135
+Adipose - Visceral (Omentum),1958,15311,1866,19135
+Adrenal Gland,1958,15311,1866,19135
+Artery - Aorta,1958,15311,1866,19135
+Artery - Coronary,1958,15311,1866,19135
+Artery - Tibial,1958,15311,1866,19135
+Bladder,1958,15311,1866,19135
+Brain - Amygdala,1958,15311,1866,19135
+Brain - Anterior cingulate cortex (BA24),1958,15311,1866,19135
+Brain - Caudate (basal ganglia),1958,15311,1866,19135
+Brain - Cerebellar Hemisphere,1958,15311,1866,19135
+Brain - Cerebellum,1958,15311,1866,19135
+Brain - Cortex,1958,15311,1866,19135
+Brain - Frontal Cortex (BA9),1958,15311,1866,19135
+Brain - Hippocampus,1958,15311,1866,19135
+Brain - Hypothalamus,1958,15311,1866,19135
+Brain - Nucleus accumbens (basal ganglia),1958,15311,1866,19135
+Brain - Putamen (basal ganglia),1958,15311,1866,19135
+Brain - Spinal cord (cervical c-1),1958,15311,1866,19135
+Brain - Substantia nigra,1958,15311,1866,19135
+Breast - Mammary Tissue,1958,15311,1866,19135
+Cells - Cultured fibroblasts,1958,15311,1866,19135
+Cells - EBV-transformed lymphocytes,1958,15311,1866,19135
+Cervix - Ectocervix,1958,15311,1866,19135
+Cervix - Endocervix,1958,15311,1866,19135
+Colon - Sigmoid,1958,15311,1866,19135
+Colon - Transverse,1958,15311,1866,19135
+Esophagus - Gastroesophageal Junction,1958,15311,1866,19135
+Esophagus - Mucosa,1958,15311,1866,19135
+Esophagus - Muscularis,1958,15311,1866,19135
+Fallopian Tube,1958,15311,1866,19135
+Heart - Atrial Appendage,1958,15311,1866,19135
+Heart - Left Ventricle,1958,15311,1866,19135
+Kidney - Cortex,1958,15311,1866,19135
+Kidney - Medulla,1958,15311,1866,19135
+Liver,1958,15311,1866,19135
+Lung,1958,15311,1866,19135
+Minor Salivary Gland,1958,15311,1866,19135
+Muscle - Skeletal,1958,15311,1866,19135
+Nerve - Tibial,1958,15311,1866,19135
+Ovary,1958,15311,1866,19135
+Pancreas,1958,15311,1866,19135
+Pituitary,1958,15311,1866,19135
+Prostate,1958,15311,1866,19135
+Skin - Not Sun Exposed (Suprapubic),1958,15311,1866,19135
+Skin - Sun Exposed (Lower leg),1958,15311,1866,19135
+Small Intestine - Terminal Ileum,1958,15311,1866,19135
+Spleen,1958,15311,1866,19135
+Stomach,1958,15311,1866,19135
+Testis,1958,15311,1866,19135
+Thyroid,1958,15311,1866,19135
+Uterus,1958,15311,1866,19135
+Vagina,1958,15311,1866,19135
+Whole Blood,1958,15311,1866,19135

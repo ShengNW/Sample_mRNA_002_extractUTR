@@ -1,0 +1,13 @@
+{
+  "K": 2.0,
+  "use_exact_others_median": false,
+  "random_seed": 20251003,
+  "split_fraction": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "require_both_utrs": false,
+  "require_any_utr": true,
+  "notes": "若需精确“其他组织”中位数，将 config.params.use_exact_others_median 设为 true；UTR 过滤由 require_both_utrs / require_any_utr 控制。"
+}

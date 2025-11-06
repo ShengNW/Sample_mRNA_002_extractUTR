@@ -1,0 +1,60 @@
+{
+  "mapping_priority": [
+    "MANE_Select",
+    "Ensembl_canonical"
+  ],
+  "fallback": "longest_cds",
+  "counts_by_rule": {
+    "MANE_Select": 19101,
+    "Ensembl_canonical": 35525
+  },
+  "n_genes_mapped_total": 54626,
+  "coverage_vs_labels": {
+    "n_genes_in_labels": 56200,
+    "n_genes_mapped": 54626,
+    "coverage_rate": 0.9719928825622776
+  },
+  "utrs_basic_stats": {
+    "tx_level_counts": {
+      "n_tx_rows_in_utrs_table": 54626,
+      "n_tx_with_5utr": 19060,
+      "n_tx_with_3utr": 18891,
+      "n_tx_with_any": 19135,
+      "n_tx_with_both": 18816
+    },
+    "utr5_len>0_stats": {
+      "count": 19060.0,
+      "mean": 200.60152151101784,
+      "std": 217.07526441560975,
+      "min": 1.0,
+      "5%": 22.0,
+      "50%": 135.0,
+      "95%": 593.0499999999993,
+      "max": 3561.0
+    },
+    "utr3_len>0_stats": {
+      "count": 18891.0,
+      "mean": 1788.3434969032874,
+      "std": 2108.3339084853383,
+      "min": 1.0,
+      "5%": 95.0,
+      "50%": 1086.0,
+      "95%": 5717.0,
+      "max": 32870.0
+    }
+  },
+  "gene_level_coverage": {
+    "n_label_genes": 56200,
+    "genes_with_rep_tx": 54626,
+    "actual_5utr_genes": 19060,
+    "actual_3utr_genes": 18891,
+    "actual_any_utr_genes": 19135,
+    "actual_both_utrs_genes": 18816,
+    "missing_utrs_genes": 35491
+  },
+  "train_nonempty_utrs_assert": {
+    "checked": true,
+    "n_rows_5utr_len_eq_0": 4050,
+    "n_rows_3utr_len_eq_0": 13176
+  }
+}

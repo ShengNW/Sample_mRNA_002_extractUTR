@@ -1,0 +1,163 @@
+split,organ_id,n
+test,Adipose - Subcutaneous,1958
+test,Adipose - Visceral (Omentum),1958
+test,Adrenal Gland,1958
+test,Artery - Aorta,1958
+test,Artery - Coronary,1958
+test,Artery - Tibial,1958
+test,Bladder,1958
+test,Brain - Amygdala,1958
+test,Brain - Anterior cingulate cortex (BA24),1958
+test,Brain - Caudate (basal ganglia),1958
+test,Brain - Cerebellar Hemisphere,1958
+test,Brain - Cerebellum,1958
+test,Brain - Cortex,1958
+test,Brain - Frontal Cortex (BA9),1958
+test,Brain - Hippocampus,1958
+test,Brain - Hypothalamus,1958
+test,Brain - Nucleus accumbens (basal ganglia),1958
+test,Brain - Putamen (basal ganglia),1958
+test,Brain - Spinal cord (cervical c-1),1958
+test,Brain - Substantia nigra,1958
+test,Breast - Mammary Tissue,1958
+test,Cells - Cultured fibroblasts,1958
+test,Cells - EBV-transformed lymphocytes,1958
+test,Cervix - Ectocervix,1958
+test,Cervix - Endocervix,1958
+test,Colon - Sigmoid,1958
+test,Colon - Transverse,1958
+test,Esophagus - Gastroesophageal Junction,1958
+test,Esophagus - Mucosa,1958
+test,Esophagus - Muscularis,1958
+test,Fallopian Tube,1958
+test,Heart - Atrial Appendage,1958
+test,Heart - Left Ventricle,1958
+test,Kidney - Cortex,1958
+test,Kidney - Medulla,1958
+test,Liver,1958
+test,Lung,1958
+test,Minor Salivary Gland,1958
+test,Muscle - Skeletal,1958
+test,Nerve - Tibial,1958
+test,Ovary,1958
+test,Pancreas,1958
+test,Pituitary,1958
+test,Prostate,1958
+test,Skin - Not Sun Exposed (Suprapubic),1958
+test,Skin - Sun Exposed (Lower leg),1958
+test,Small Intestine - Terminal Ileum,1958
+test,Spleen,1958
+test,Stomach,1958
+test,Testis,1958
+test,Thyroid,1958
+test,Uterus,1958
+test,Vagina,1958
+test,Whole Blood,1958
+train,Adipose - Subcutaneous,15311
+train,Adipose - Visceral (Omentum),15311
+train,Adrenal Gland,15311
+train,Artery - Aorta,15311
+train,Artery - Coronary,15311
+train,Artery - Tibial,15311
+train,Bladder,15311
+train,Brain - Amygdala,15311
+train,Brain - Anterior cingulate cortex (BA24),15311
+train,Brain - Caudate (basal ganglia),15311
+train,Brain - Cerebellar Hemisphere,15311
+train,Brain - Cerebellum,15311
+train,Brain - Cortex,15311
+train,Brain - Frontal Cortex (BA9),15311
+train,Brain - Hippocampus,15311
+train,Brain - Hypothalamus,15311
+train,Brain - Nucleus accumbens (basal ganglia),15311
+train,Brain - Putamen (basal ganglia),15311
+train,Brain - Spinal cord (cervical c-1),15311
+train,Brain - Substantia nigra,15311
+train,Breast - Mammary Tissue,15311
+train,Cells - Cultured fibroblasts,15311
+train,Cells - EBV-transformed lymphocytes,15311
+train,Cervix - Ectocervix,15311
+train,Cervix - Endocervix,15311
+train,Colon - Sigmoid,15311
+train,Colon - Transverse,15311
+train,Esophagus - Gastroesophageal Junction,15311
+train,Esophagus - Mucosa,15311
+train,Esophagus - Muscularis,15311
+train,Fallopian Tube,15311
+train,Heart - Atrial Appendage,15311
+train,Heart - Left Ventricle,15311
+train,Kidney - Cortex,15311
+train,Kidney - Medulla,15311
+train,Liver,15311
+train,Lung,15311
+train,Minor Salivary Gland,15311
+train,Muscle - Skeletal,15311
+train,Nerve - Tibial,15311
+train,Ovary,15311
+train,Pancreas,15311
+train,Pituitary,15311
+train,Prostate,15311
+train,Skin - Not Sun Exposed (Suprapubic),15311
+train,Skin - Sun Exposed (Lower leg),15311
+train,Small Intestine - Terminal Ileum,15311
+train,Spleen,15311
+train,Stomach,15311
+train,Testis,15311
+train,Thyroid,15311
+train,Uterus,15311
+train,Vagina,15311
+train,Whole Blood,15311
+val,Adipose - Subcutaneous,1866
+val,Adipose - Visceral (Omentum),1866
+val,Adrenal Gland,1866
+val,Artery - Aorta,1866
+val,Artery - Coronary,1866
+val,Artery - Tibial,1866
+val,Bladder,1866
+val,Brain - Amygdala,1866
+val,Brain - Anterior cingulate cortex (BA24),1866
+val,Brain - Caudate (basal ganglia),1866
+val,Brain - Cerebellar Hemisphere,1866
+val,Brain - Cerebellum,1866
+val,Brain - Cortex,1866
+val,Brain - Frontal Cortex (BA9),1866
+val,Brain - Hippocampus,1866
+val,Brain - Hypothalamus,1866
+val,Brain - Nucleus accumbens (basal ganglia),1866
+val,Brain - Putamen (basal ganglia),1866
+val,Brain - Spinal cord (cervical c-1),1866
+val,Brain - Substantia nigra,1866
+val,Breast - Mammary Tissue,1866
+val,Cells - Cultured fibroblasts,1866
+val,Cells - EBV-transformed lymphocytes,1866
+val,Cervix - Ectocervix,1866
+val,Cervix - Endocervix,1866
+val,Colon - Sigmoid,1866
+val,Colon - Transverse,1866
+val,Esophagus - Gastroesophageal Junction,1866
+val,Esophagus - Mucosa,1866
+val,Esophagus - Muscularis,1866
+val,Fallopian Tube,1866
+val,Heart - Atrial Appendage,1866
+val,Heart - Left Ventricle,1866
+val,Kidney - Cortex,1866
+val,Kidney - Medulla,1866
+val,Liver,1866
+val,Lung,1866
+val,Minor Salivary Gland,1866
+val,Muscle - Skeletal,1866
+val,Nerve - Tibial,1866
+val,Ovary,1866
+val,Pancreas,1866
+val,Pituitary,1866
+val,Prostate,1866
+val,Skin - Not Sun Exposed (Suprapubic),1866
+val,Skin - Sun Exposed (Lower leg),1866
+val,Small Intestine - Terminal Ileum,1866
+val,Spleen,1866
+val,Stomach,1866
+val,Testis,1866
+val,Thyroid,1866
+val,Uterus,1866
+val,Vagina,1866
+val,Whole Blood,1866

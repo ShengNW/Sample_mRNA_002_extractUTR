@@ -1,0 +1,9 @@
+﻿# Ignore everything by default
+/*
+
+# Keep these:
+!/.gitignore
+!/README.md
+!/src/
+!/config/
+!/reports/

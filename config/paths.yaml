@@ -1,0 +1,42 @@
+# 路径区（Windows 可用反斜杠或正斜杠；建议保持如下写法）
+paths:
+  # 标签真源（parquet）
+  parquet_labels: "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_001_1extractDT/expression_labels.parquet"
+
+  # 原始参考数据根目录（见 RowDT_dir.txt）
+  rowdata_root: "F:/CODE/social/JianZhi/mRNA/RowData_mRNA"   # :contentReference[oaicite:2]{index=2}
+  ref_gtf_gz: "F:/CODE/social/JianZhi/mRNA/RowData_mRNA/data/ref/ensembl/Homo_sapiens.GRCh38.115.gtf.gz"   # :contentReference[oaicite:3]{index=3}
+  ref_fa_gz:  "F:/CODE/social/JianZhi/mRNA/RowData_mRNA/data/ref/ensembl/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz" # :contentReference[oaicite:4]{index=4}
+
+  # 本项目（当前目录）内的输出位置
+  out_root: "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR"
+  labels_dir:  "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/data_intermediate/labels"
+  mapping_dir: "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/data_intermediate/mapping"
+  utrs_dir:    "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/data_intermediate/utrs"
+  train_dir:   "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/data_intermediate/train"
+  tmp_dir:     "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/tmp"
+  reports_dir: "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/reports"
+
+reports:
+  manifest_labels_json: "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/reports/manifest.labels.json"
+  mapping_report_json:  "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/reports/mapping_report.json"
+  thresholds_json:      "F:/CODE/social/JianZhi/mRNA/Sample_mRNA_002_extractUTR/reports/thresholds.json"
+
+params:
+  # 二分类阈值：TPM ≥ median(其他组织) × K 记为 1；为兼顾性能，默认使用“全体中位数”近似“其他组织中位数”（差异对 55 组织面板通常极小）:contentReference[oaicite:5]{index=5}
+  K: 2.0
+  use_exact_others_median: false  # 若设为 true，将使用确切“其他组织中位数”（更慢）
+
+  random_seed: 20251003
+  # 数据切分（按 gene_id 哈希，保证同一基因不跨集合）
+  split:
+    train: 0.8
+    val:   0.1
+    test:  0.1
+
+  # 代表转录本选择优先级（按 faGTF_report.md 的可用标签：MANE→Canonical→兜底最长CDS）:contentReference[oaicite:6]{index=6}
+  mapping_priority: ["MANE_Select", "Ensembl_canonical"]
+  fallback_rule: "longest_cds"    # 可改为 "longest_utr3"
+
+  # UTR 提取大小写兼容（five_prime_UTR/three_prime_UTR & 小写变体）:contentReference[oaicite:7]{index=7}
+  feature_case_insensitive: true

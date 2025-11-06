@@ -1,0 +1,14 @@
+column,dtype,nonnull,missing,unique,missing_rate
+transcript_id,object,1033290,0,19135,0.0
+gene_id,object,1033290,0,19135,0.0
+organ_id,category,1033290,0,54,0.0
+expr_value,float64,1033290,0,828027,0.0
+utr5_seq,object,1033290,0,18929,0.0
+utr3_seq,object,1033290,0,18733,0.0
+utr5_len,int64,1033290,0,1086,0.0
+utr3_len,int64,1033290,0,5348,0.0
+gc_5,float64,1033290,0,8078,0.0
+gc_3,float64,1033290,0,16326,0.0
+label_cls,int8,1033290,0,2,0.0
+label_reg_log1p,float64,1033290,0,828027,0.0
+split,category,1033290,0,3,0.0
